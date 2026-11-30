@@ -1,33 +1,36 @@
-// write a c program to find the largest number within an array //
+/* wcp to read multiple positive and negative elements into an array and seperate the positive and negative elements. Display all the positive elements first 
+followed by all negative elements without using any sorting method */
 #include <stdio.h>
-
 int main()
 {
-    int i, n, max;
+    int a[100], n, i;
 
-    printf("Enter the size of an array: ");
+    printf("Enter the number of elements: ");
     scanf("%d", &n);
 
-    int a[n];
-
-    printf("Enter the elements:\n");
-
+    printf("Enter the array elements:\n");
     for(i = 0; i < n; i++)
     {
         scanf("%d", &a[i]);
     }
 
-    max = a[0];
-
-    for(i = 1; i < n; i++)
+    printf("Positive elements: ");
+    for(i = 0; i < n; i++)
     {
-        if(a[i] > max)
+        if(a[i] > 0)
         {
-            max = a[i];
+            printf("%d ", a[i]);
         }
     }
 
-    printf("Largest = %d", max);
+    printf("\nNegative elements: ");
+    for(i = 0; i < n; i++)
+    {
+        if(a[i] < 0)
+        {
+            printf("%d ", a[i]);
+        }
+    }
 
     return 0;
 }
