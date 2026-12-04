@@ -1,36 +1,17 @@
-/* wcp to find sum of even index and odd index elements seperately */
+/* write a c program to sum the elements of array */
 
-#include <stdio.h>
+#include<stdio.h>
 
 int main()
 {
-    int a[100], n, i;
-    int evenSum = 0, oddSum = 0;
-
-    printf("Enter the number of elements: ");
-    scanf("%d", &n);
-
-    printf("Enter the array elements:\n");
-    for(i = 0; i < n; i++)
-    {
-        scanf("%d", &a[i]);
-    }
-
-    for(i = 0; i < n; i++)
-    {
-        if(i % 2 == 0)
-        {
-            evenSum = evenSum + a[i];
-        }
-        else
-        {
-            oddSum = oddSum + a[i];
-        }
-    }
-
-    printf("Sum of even index elements = %d\n", evenSum);
-    printf("Sum of odd index elements = %d\n", oddSum);
-
-    return 0;
+	int i, a[]={1, 4, 5, 9, 6, 8};
+	int sum = 0;
+	
+	for(i=0; i<6; i++)
+	{
+		sum = sum + a[i];
+	}
+	
+	printf("\n The sum of array is : %d", sum);
+	return 0;
 }
-
